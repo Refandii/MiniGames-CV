@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AoGi Quiz - Enhance Your CV with Gemini AI</title>
+  <title>AoGi #6 Quiz - Transform Learning Formats with Gemini Notebook</title>
   <!-- Library Tone.js untuk BGM & SFX -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
   <style>
@@ -598,11 +598,11 @@
     <!-- START SCREEN -->
     <div id="start-screen" class="screen active">
       <div style="text-align: center;">
-        <span class="badge-top">✨ AoGi • Gemini Academy 2026</span>
+        <span class="badge-top">✨ AoGi #6 • Gemini Academy 2026</span>
       </div>
-      <h1>CV & Career Branding Quiz</h1>
-      <p>Uji pemahamanmu tentang cara meningkatkan kualitas <b>CV, Portofolio Web, dan LinkedIn</b> dengan <b>Gemini
-          AI</b>!</p>
+      <h1>Gemini Notebook Mastery Quiz</h1>
+      <p>Uji pemahamanmu tentang cara mengubah file materi kuliah menjadi <b>berbagai format belajar interaktif</b>
+        dengan <b>Gemini Notebook</b>!</p>
 
       <div class="rules-box">
         <ul class="rules-list">
@@ -629,7 +629,8 @@
         <span class="badge-top">🔒 Sesi Selesai</span>
       </div>
       <h2>Kamu Sudah Mengerjakan!</h2>
-      <p>Terima kasih telah berpartisipasi dalam kuis sesi <b>Enhance Your CV with Gemini AI</b>.</p>
+      <p>Terima kasih telah berpartisipasi dalam kuis sesi <b>Transform Course Material Files with Gemini Notebook</b>.
+      </p>
 
       <div class="result-card">
         <div class="participant-tag" id="locked-name">Peserta</div>
@@ -710,7 +711,7 @@
         <span class="badge-top">🎉 Kuis Selesai</span>
       </div>
       <h2 id="end-title">Hasil Akhir Kuis</h2>
-      <p id="end-subtitle">Terima kasih telah menyimak materi AoGi: Enhance Your CV with Gemini AI hari ini!</p>
+      <p id="end-subtitle">Terima kasih telah menyimak materi AoGi #6: Gemini Notebook hari ini!</p>
 
       <div class="result-card">
         <div class="participant-tag" id="final-name-display">Peserta</div>
@@ -728,643 +729,639 @@
 
   <script>
     // Kunci penyimpanan lokal agar 1 orang/perangkat hanya bisa mengerjakan 1 kali
-    const STORAGE_KEY = 'aogi_gemini_cv_quiz_v1';
+    const STORAGE_KEY = 'aogi_gemini_notebook_formats_quiz_v1';
 
-    // 20 Soal Pilihan Ganda (4 Opsi) berdasarkan materi AoGi: Enhance the Quality of Your CV's Appearance with Gemini AI
+    // 20 Soal Pilihan Ganda (4 Opsi) berdasarkan materi AoGi #6: Transform Course Material Files into Various Learning Formats with Gemini Notebook
     const questions = [
       {
-        text: "Dalam Modul 1 (Visual Branding), pada jenis CV atau profil manakah penggunaan pas foto sebaiknya DIHINDARI?",
+        text: "Apa nama layanan Google sebelumnya sebelum berevolusi menjadi asisten riset dan belajar berbasis sumber bernama Gemini Notebook?",
         options: [
-          "CV untuk industri kreatif dan agensi desain",
-          "CV standar yang ditujukan untuk sistem penyaringan ATS",
-          "Profil profesional LinkedIn untuk personal branding",
-          "CV untuk lamaran perusahaan korporat lokal"
+          "Google Bard Workspace",
+          "NotebookLM",
+          "Google Keep Studio",
+          "Project Genie Labs"
         ],
         correctIndex: 1
       },
       {
-        text: "Istilah teknis dalam prompt Nano Banana yang memastikan hasil pas foto formal tetap mempertahankan kemiripan struktur wajah asli 100% disebut...",
+        text: "Bagaimana mekanisme kerja Gemini Notebook dalam meminimalkan risiko halusinasi AI saat menjawab pertanyaan pengguna?",
         options: [
-          "Softbox Lighting Alignment",
-          "Identity Preservation",
-          "Multi-Image Fusion",
-          "Eye-Level Composition"
+          "Mengandalkan pencarian web secara otomatis pada setiap jawaban yang dihasilkan",
+          "Menjawab berdasarkan sumber unggahan pengguna dan menyertakan sitasi yang merujuk ke bagian asli dokumen",
+          "Membatasi panjang jawaban maksimal 120 karakter agar tidak keluar dari topik utama",
+          "Hanya menerima dokumen berformat PDF akademik yang telah terindeks di Google Scholar"
         ],
         correctIndex: 1
       },
       {
-        text: "Berdasarkan standar komposisi pas foto korporat yang dibahas di Modul 1, bagaimana sudut pengambilan gambar dan pencahayaan yang ideal?",
+        text: "Manakah kombinasi jenis sumber berikut ini yang seluruhnya didukung untuk diunggah ke dalam Gemini Notebook?",
         options: [
-          "Sudut low-angle dengan pencahayaan dramatis kontras tinggi",
-          "Sudut sejajar mata (eye-level) dengan pencahayaan studio lembut (softbox)",
-          "Sudut high-angle dari atas dengan latar belakang ruang kerja kantor",
-          "Komposisi seluruh badan (full-body) dengan cahaya alami luar ruangan"
+          "PDF, Google Sheets, video YouTube publik, file audio, gambar, dan ePub",
+          "File executable (.exe), database SQL mentah, PDF, dan video YouTube privat",
+          "Word, PowerPoint, video TikTok privat, gambar, dan arsip terenkripsi (.rar)",
+          "Google Docs, URL situs web berbayar (paywall), file audio, dan proyek Figma"
+        ],
+        correctIndex: 0
+      },
+      {
+        text: "Pengaturan apa yang perlu dilakukan pengguna pada fitur Chat di Gemini Notebook jika ingin jawaban 100% berfokus pada dokumen sumber tanpa tambahan informasi luar?",
+        options: [
+          "Mengaktifkan mode Deep Think Engine ke tingkatan Extended",
+          "Mematikan opsi pencarian web (web search) di pengaturan obrolan",
+          "Mengubah seluruh catatan menjadi file PDF baru terlebih dahulu",
+          "Menghapus riwayat obrolan sebelum mengajukan pertanyaan berikutnya"
         ],
         correctIndex: 1
       },
       {
-        text: "Manakah urutan 5 anatomi wajib CV modern yang ramah sistem ATS (ATS-Friendly) pada Modul 2?",
+        text: "Pada halaman utama (Beranda) Gemini Notebook, terdapat 5 tab filter navigasi atas. Manakah urutan yang tepat?",
         options: [
-          "Header & Kontak, Photo Profile, Hobby, Experience, References",
-          "Header & Kontak, Professional Summary, Experience & Impact, Education, Skills & Certifications",
-          "Professional Summary, Education, Organization, Portfolio Link, Salary Expectation",
-          "Personal Data, Career Objective, Soft Skills, Hard Skills, Achievement"
+          "Home, Recent, Starred, Trash, dan Settings",
+          "All, My notebooks, Discover, Shared with me, dan Collections",
+          "Sources, Chat, Studio, Templates, dan Public Gallery",
+          "My Drive, Shared Drives, Featured, Bookmarks, dan Archive"
         ],
         correctIndex: 1
       },
       {
-        text: "Dalam Formula XYZ ala Google untuk menulis poin pengalaman di CV, huruf 'Y' merepresentasikan komponen apa?",
+        text: "Ruang kerja utama Gemini Notebook terbagi menjadi 3 panel vertikal. Apa fungsi utama dari panel sebelah kiri (Sources)?",
         options: [
-          "Aksi, alat, atau metode spesifik yang digunakan untuk menyelesaikan tugas",
-          "Metrik, angka, persentase, atau hasil nyata yang dapat diukur",
-          "Nama jabatan dan tanggung jawab harian secara deskriptif",
-          "Tujuan jangka panjang perusahaan tempat kandidat melamar"
+          "Menghasilkan output otomatis seperti Audio Overview, Mind Map, dan Flashcards",
+          "Mengunggah file/tautan (+ Add sources), membuat catatan (+ Create note), dan mencari sumber web",
+          "Melakukan diskusi tanya jawab AI dengan kartu panduan awal dan kolom perintah",
+          "Mengatur izin berbagi notebook ke teman atau rekan kerja (mode lihat/edit)"
         ],
         correctIndex: 1
       },
       {
-        text: "Manakah contoh penulisan poin Experience pada CV yang paling tepat menerapkan aturan Formula XYZ dan Action Verbs?",
+        text: "Berapa total format produk pembelajaran yang tersedia di dalam menu 'Studio' pada Gemini Notebook sesuai materi AoGi #6?",
         options: [
-          "Bertanggung jawab mengelola akun media sosial organisasi selama satu periode kepengurusan",
-          "Meningkatkan interaksi audiens sebesar 45% dalam 3 bulan melalui strategi konten visual terstruktur",
-          "Membantu panitia acara kampus dalam membuat desain poster dan publikasi di Instagram",
-          "Aktif berpartisipasi sebagai anggota divisi acara dan bekerja sama dengan tim kreatif"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Dalam template prompt optimasi bagian Experience CV di Modul 2, berapa batas maksimal poin yang disarankan per pengalaman agar CV tetap ringkas dan mudah dipindai rekruter?",
-        options: [
-          "Maksimal 2 poin per pengalaman",
-          "Maksimal 3 poin per pengalaman",
-          "Maksimal 5 poin per pengalaman",
-          "Maksimal 6 poin per pengalaman"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Fitur antarmuka pada Gemini Canvas yang sangat membantu saat menyusun dan merevisi draf CV secara terstruktur di Modul 2 adalah...",
-        options: [
-          "Audio Overview Mode",
-          "Side-by-side Editor",
-          "Deep Research Planner",
-          "Spatial 3D Simulator"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Pada Modul 3 (CV-to-Web), format keluaran kode apa yang dihasilkan Gemini Canvas agar website portofolio personal langsung siap dijalankan di browser?",
-        options: [
-          "Tiga file terpisah (index.html, style.css, script.js) dalam folder ZIP",
-          "Satu file HTML lengkap yang menggabungkan struktur HTML, CSS, dan JavaScript",
-          "File dokumen PDF interaktif yang dilengkapi tautan navigasi eksternal",
-          "Kode backend Python dan database SQL untuk menyimpan data pengunjung"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Komponen bagian apa saja yang ditargetkan dalam template prompt Website Portofolio Satu Halaman (Single-Page) pada Modul 3?",
-        options: [
-          "Login Form, Dashboard Admin, Blog Artikel, dan Kolom Komentar",
-          "Hero Section, Experience Timeline, Project Cards, Skills Badge, dan tombol Download CV",
-          "Video Background, Galeri Foto Fullscreen, Peta Lokasi, dan Formulir Pembayaran",
-          "Tabel Harga Jasa, Testimoni Klien, Kalender Booking, dan Live Chat"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Dalam Modul 4 (Optimasi Profil LinkedIn), berapa batas maksimal karakter per opsi untuk LinkedIn Headline kaya kata kunci yang diminta dalam template prompt?",
-        options: [
-          "Maksimal 120 karakter",
-          "Maksimal 160 karakter",
-          "Maksimal 220 karakter",
-          "Maksimal 300 karakter"
+          "6 format pembelajaran",
+          "7 format pembelajaran",
+          "9 format pembelajaran",
+          "12 format pembelajaran"
         ],
         correctIndex: 2
       },
       {
-        text: "Bagaimana aturan penulisan draf bagian 'About' pada profil LinkedIn sesuai panduan demo live prompting di Modul 4?",
+        text: "Manakah fitur terbaru (berlabel 'New!') di dalam menu Studio Gemini Notebook yang menyajikan narasi bergambar panel-demi-panel untuk menyederhanakan studi kasus?",
         options: [
-          "Maksimal 5 paragraf menggunakan sudut pandang orang ketiga yang formal",
-          "Maksimal 3 paragraf dengan sudut pandang orang pertama yang hangat dan diakhiri ajakan berjejaring",
-          "Satu paragraf panjang berisi daftar seluruh kata kunci teknis tanpa jeda",
-          "Berupa daftar poin (bullet points) yang menyalin persis isi pengalaman kerja di CV"
+          "Infographic",
+          "Comics",
+          "Video Overview",
+          "Mind Map"
         ],
         correctIndex: 1
       },
       {
-        text: "Di bagian manakah pada profil LinkedIn tautan website portofolio hasil Modul 3 sebaiknya disematkan agar langsung terlihat oleh rekruter?",
+        text: "Pada Format 1 (Audio Overview), gaya penyajian seperti apa yang dihasilkan untuk membantu mahasiswa memahami konsep rumit saat di perjalanan?",
         options: [
-          "Bagian Licenses & Certifications",
-          "Bagian Featured",
-          "Bagian Volunteering",
-          "Bagian Honors & Awards"
+          "Pembacaan teks dokumen sumber secara monoton dari halaman awal hingga akhir",
+          "Ringkasan diskusi audio dialogis bergaya podcast edukatif antar penyiar AI",
+          "Rekaman kuliah satu arah berdurasi 60 menit tanpa analogi sehari-hari",
+          "Kumpulan efek suara dan musik latar instrumental untuk fokus belajar"
         ],
         correctIndex: 1
       },
       {
-        text: "Langkah evaluasi pada Modul 4 yang dilakukan dengan membandingkan profil LinkedIn serta CV terhadap deskripsi pekerjaan target disebut...",
+        text: "Apa bentuk hasil output yang didapatkan pengguna ketika menggunakan Format 3 (Video Overview) di Gemini Notebook Studio?",
         options: [
-          "Recruiter Keyword Indexing",
-          "Job Match Audit",
-          "ATS Parsing Simulation",
-          "Career Storytelling Review"
+          "File video animasi 3D beresolusi 4K yang langsung terunggah ke YouTube",
+          "Storyboard dan naskah video microlearning dua kolom (Visual + Audio) siap rekam",
+          "Kumpulan slide presentasi PowerPoint yang dilengkapi transisi otomatis",
+          "Diagram jaringan interaktif untuk simulasi fisika ruang spasial"
         ],
         correctIndex: 1
       },
       {
-        text: "Model AI generasi dan pengeditan gambar dari Google DeepMind yang dirilis pada 8 Desember 2026 dan digunakan untuk mengedit elemen gambar secara presisi adalah...",
+        text: "Dalam contoh studi kasus materi (Probabilitas Bersyarat & Teorema Bayes), konsep mana yang digambarkan sebagai 'Backward Reasoning' (melacak balik penyebab dari sebuah akibat)?",
         options: [
-          "Imagen 4",
-          "Nano Banana 3",
-          "Veo 3.1",
-          "Lyria 3 Pro"
+          "Probabilitas Bersyarat (Lensa Fokus)",
+          "Kejadian Independen (Jalur Paralel)",
+          "Hukum Probabilitas Total (Gambaran Besar)",
+          "Teorema Bayes (Jejak Akar Masalah)"
+        ],
+        correctIndex: 3
+      },
+      {
+        text: "Kartu hafalan konsep (Front/Back) yang dihasilkan melalui Format 6 (Flashcards) dirancang mendukung metode belajar spaced repetition dan siap diimpor ke aplikasi apa?",
+        options: [
+          "Google Sheets",
+          "Anki",
+          "Canva Docs",
+          "Google Keep"
         ],
         correctIndex: 1
       },
       {
-        text: "Model keluarga Gemini 4 yang dirancang khusus untuk penalaran mendalam (reasoning), rekayasa perangkat lunak multi-langkah, dan agen otonom jangka panjang adalah...",
+        text: "Saat membuat bank soal evaluasi melalui Format 7 (Quiz), rentang tingkat kesulitan kognitif (Bloom's Taxonomy) yang disarankan dalam contoh prompt adalah...",
         options: [
-          "Gemini 4 Hydrogen",
-          "Gemini 4 Carbon",
-          "Gemini 4 Neon",
-          "Gemini 4 Lite"
+          "C1 (Mengingat) saja agar mudah dihafal",
+          "C2 hingga C4 (dari pemahaman mudah ke tingkat analisis kasus)",
+          "C5 hingga C6 (evaluasi dan penciptaan karya ilmiah tingkat lanjut)",
+          "Level dasar tanpa disertai kunci jawaban maupun pembahasan"
         ],
         correctIndex: 1
       },
       {
-        text: "Mesin komputasi paralel khusus pada Gemini yang memiliki tingkatan Standard, Extended, dan Deep Think untuk pemecahan masalah sains dan logika formal adalah...",
+        text: "Apa tujuan utama dari Format 8 (Infographic) yang dihasilkan melalui panel Studio Gemini Notebook?",
         options: [
-          "Deep Research Engine",
-          "Deep Think Engine",
-          "Gemini Reasoning Core",
-          "Project Genie Engine"
+          "Menyusun laporan akademik komprehensif hingga puluhan halaman",
+          "Menyajikan rangkuman visual satu lembar (cheat sheet) yang terstruktur bagi mahasiswa visual",
+          "Membuat skrip dialog percakapan dua arah untuk latihan wawancara kerja",
+          "Mengubah seluruh file audio menjadi transkrip teks mentah tanpa gambar"
         ],
         correctIndex: 1
       },
       {
-        text: "Berapa total kapasitas penyimpanan Google One (Drive, Foto, Gmail) yang diperoleh mahasiswa aktif pada paket gratis Google AI Plus selama 12 bulan?",
+        text: "Dalam Framework Prompting sukses di Gemini Notebook yang disingkat 'PREP', huruf 'E' dan 'P' terakhir secara berurutan merujuk pada...",
         options: [
-          "15 GB",
-          "200 GB",
-          "400 GB",
-          "5 TB"
+          "Evaluation dan Persona",
+          "Task (Tugas) dan Parameters & Output Style",
+          "Example dan Platform",
+          "Execution dan Prior Knowledge"
+        ],
+        correctIndex: 1
+      },
+      {
+        text: "Tiga karakteristik utama yang mendefinisikan sebuah 'Exclusive Prompt' menurut materi presentasi adalah...",
+        options: [
+          "Panjang, Kompleks, dan Teknis",
+          "Objektif, Kontekstual, dan Prediktif",
+          "Singkat, Umum, dan Fleksibel",
+          "Kreatif, Imajinatif, dan Bebas"
+        ],
+        correctIndex: 1
+      },
+      {
+        text: "Dalam struktur dasar prompting (Persona, Task, Context, Format), komponen manakah yang berfungsi mencegah AI membuat 'asumsi buta' dan mempersempit ruang jawaban?",
+        options: [
+          "Persona (Peran)",
+          "Task (Tugas Utama)",
+          "Context (Konteks)",
+          "Format (Format)"
         ],
         correctIndex: 2
       },
       {
-        text: "Apa judul kelas dari Dicoding yang dapat diklaim gratis (beserta E-Certificate) untuk memandu persiapan karier, resume, dan wawancara dengan Gemini?",
+        text: "Pada tahapan seleksi Google Student Ambassador (GSA) Bagian 2, syarat khusus apa yang berlaku untuk pembuatan video perkenalan diri yang diunggah ke YouTube?",
         options: [
-          "Belajar Dasar Pemrograman Web dan AI",
+          "Video animasi menggunakan avatar AI berdurasi maksimal 30 detik",
+          "Video Self-record dengan aturan No Cut No Edit",
+          "Video dokumenter kelompok bersama dosen pembimbing kampus",
+          "Video tutorial coding aplikasi web menggunakan Google Cloud"
+        ],
+        correctIndex: 1
+      },
+      {
+        text: "Berapa total kapasitas penyimpanan Google One dan masa berlaku gratis paket Google AI Plus yang ditawarkan khusus untuk mahasiswa aktif?",
+        options: [
+          "100 GB selama 6 bulan",
+          "400 GB selama 12 bulan",
+          "1 TB selama 24 bulan",
+          "5 TB selama 4 tahun"
+        ],
+        correctIndex: 1
+      },
+      {
+        text: "Manakah judul kelas gratis dari Dicoding (termasuk E-Certificate) yang direkomendasikan di akhir sesi untuk akselerasi karier dengan Gemini?",
+        options: [
+          "Belajar Dasar Analisis Data dan Probabilitas",
           "Akselerasi Karier dan Produktivitas dengan Gemini",
-          "Membangun Portofolio Digital dengan Google Cloud",
-          "Strategi Lolos Seleksi Kerja di Era AI"
-        ],
-        correctIndex: 1
-      },
-      {
-        text: "Kapan batas akhir periode penukaran (redeem) penawaran gratis Google AI Plus selama 12 bulan bagi mahasiswa yang memenuhi syarat?",
-        options: [
-          "30 November 2026",
-          "31 Desember 2026",
-          "31 Januari 2027",
-          "28 Februari 2027"
+          "Membuat Media Pembelajaran Interaktif dengan AI",
+          "Fundamental Generative AI untuk Mahasiswa"
         ],
         correctIndex: 1
       }
     ];
 
     // Game State Variables
-    let playerName = "";
     let currentQuestionIndex = 0;
     let score = 0;
     let correctCount = 0;
     let streak = 0;
+    let playerName = "";
     let totalTimeLeft = 300; // 5 menit = 300 detik
     let globalTimerInterval = null;
-    let isProcessing = false;
+    let isAnswered = false;
+    let isGameOver = false;
 
-    // Audio Variables
-    let bgmSynth = null;
-    let bgmLoop = null;
-    let sfxSynth = null;
-    let isAudioInit = false;
-
-    // Buff States
-    let buffs = {
-      eliminate: 0,
-      double: 0,
-      shield: 0
+    // Buff State
+    let activeBuffs = {
+      eliminateNext: false,
+      doublePointsRemaining: 0,
+      shieldActive: false
     };
 
     // DOM Elements
-    const screens = {
-      start: document.getElementById('start-screen'),
-      locked: document.getElementById('locked-screen'),
-      countdown: document.getElementById('countdown-screen'),
-      game: document.getElementById('game-screen'),
-      buff: document.getElementById('buff-screen'),
-      calculating: document.getElementById('calculating-screen'),
-      end: document.getElementById('end-screen')
-    };
-
     const elements = {
+      screens: {
+        start: document.getElementById('start-screen'),
+        locked: document.getElementById('locked-screen'),
+        countdown: document.getElementById('countdown-screen'),
+        game: document.getElementById('game-screen'),
+        buff: document.getElementById('buff-screen'),
+        calculating: document.getElementById('calculating-screen'),
+        end: document.getElementById('end-screen')
+      },
       playerNameInput: document.getElementById('player-name'),
       nameError: document.getElementById('name-error'),
+      lockedName: document.getElementById('locked-name'),
+      lockedScore: document.getElementById('locked-score'),
+      lockedStats: document.getElementById('locked-stats'),
       countdownNumber: document.getElementById('countdown-number'),
-      score: document.getElementById('score-display'),
-      streak: document.getElementById('streak-display'),
-      qNumber: document.getElementById('question-number'),
-      totalQ: document.getElementById('total-questions'),
-      timer: document.getElementById('timer-display'),
-      activeBuffs: document.getElementById('active-buffs-container'),
-      question: document.getElementById('question-text'),
+      scoreDisplay: document.getElementById('score-display'),
+      streakDisplay: document.getElementById('streak-display'),
+      questionNumber: document.getElementById('question-number'),
+      totalQuestions: document.getElementById('total-questions'),
+      timerDisplay: document.getElementById('timer-display'),
+      activeBuffsContainer: document.getElementById('active-buffs-container'),
+      questionText: document.getElementById('question-text'),
       optionsContainer: document.getElementById('options-container'),
-      feedback: document.getElementById('feedback-msg'),
+      feedbackMsg: document.getElementById('feedback-msg'),
+      endTitle: document.getElementById('end-title'),
+      endSubtitle: document.getElementById('end-subtitle'),
       finalName: document.getElementById('final-name-display'),
       finalScore: document.getElementById('final-score-display'),
       finalStats: document.getElementById('final-stats-display'),
-      evaluationMsg: document.getElementById('evaluation-msg'),
-      endTitle: document.getElementById('end-title'),
-      endSubtitle: document.getElementById('end-subtitle'),
-      lockedName: document.getElementById('locked-name'),
-      lockedScore: document.getElementById('locked-score'),
-      lockedStats: document.getElementById('locked-stats')
+      evaluationMsg: document.getElementById('evaluation-msg')
     };
 
-    // Cek apakah peserta sudah pernah mengerjakan saat halaman dimuat
-    window.onload = function () {
-      elements.totalQ.innerText = questions.length;
+    // Audio System (Tone.js dengan fallback aman)
+    let synth = null;
+    let bgmLoop = null;
+
+    async function initAudio() {
       try {
-        const savedRecord = localStorage.getItem(STORAGE_KEY);
-        if (savedRecord) {
-          const data = JSON.parse(savedRecord);
-          showLockedScreen(data);
+        if (typeof Tone !== 'undefined') {
+          await Tone.start();
+          if (!synth) {
+            synth = new Tone.PolySynth(Tone.Synth, {
+              oscillator: { type: "triangle" },
+              envelope: { attack: 0.02, decay: 0.1, sustain: 0.1, release: 0.4 }
+            }).toDestination();
+            synth.volume.value = -8;
+          }
+          startBGM();
         }
       } catch (e) {
-        console.warn("Penyimpanan lokal tidak tersedia:", e);
-      }
-    };
-
-    function switchScreen(screenName) {
-      Object.values(screens).forEach(s => s.classList.remove('active'));
-      if (screens[screenName]) {
-        screens[screenName].classList.add('active');
+        console.warn("Audio tidak dapat diinisialisasi:", e);
       }
     }
 
-    function showLockedScreen(data) {
-      elements.lockedName.innerText = `Peserta: ${data.name || 'Peserta Workshop'}`;
-      elements.lockedScore.innerText = `${data.score || 0} Poin`;
-      elements.lockedStats.innerText = `Jawaban Benar: ${data.correctCount || 0} / ${questions.length} Soal`;
-      switchScreen('locked');
-    }
-
-    // Inisialisasi Audio (Tone.js)
-    async function initAudio() {
-      if (isAudioInit || typeof Tone === 'undefined') return;
-      try {
-        await Tone.start();
-        sfxSynth = new Tone.PolySynth(Tone.Synth).toDestination();
-        sfxSynth.volume.value = -8;
-
-        bgmSynth = new Tone.Synth({
-          oscillator: { type: 'sine' },
-          envelope: { attack: 0.1, decay: 0.3, sustain: 0.2, release: 0.8 }
-        }).toDestination();
-        bgmSynth.volume.value = -20;
-
-        const notes = ['C4', 'E4', 'G4', 'B4', 'A4', 'G4', 'E4', 'D4'];
-        let noteIdx = 0;
-        bgmLoop = new Tone.Loop((time) => {
-          bgmSynth.triggerAttackRelease(notes[noteIdx % notes.length], '8n', time);
-          noteIdx++;
-        }, '4n');
-
-        Tone.Transport.bpm.value = 95;
-        bgmLoop.start(0);
-        Tone.Transport.start();
-        isAudioInit = true;
-      } catch (err) {
-        console.warn("Audio dilewati:", err);
-      }
-    }
-
-    function playSfx(type) {
-      if (!isAudioInit || !sfxSynth) return;
+    function playSFX(type) {
+      if (!synth || typeof Tone === 'undefined') return;
       try {
         const now = Tone.now();
-        if (type === 'correct') {
-          sfxSynth.triggerAttackRelease(['C5', 'E5', 'G5'], '16n', now);
+        if (type === 'click') {
+          synth.triggerAttackRelease("C5", "32n", now);
+        } else if (type === 'correct') {
+          synth.triggerAttackRelease(["C5", "E5", "G5"], "16n", now);
         } else if (type === 'wrong') {
-          sfxSynth.triggerAttackRelease(['Eb3', 'D3'], '8n', now);
+          synth.triggerAttackRelease(["C3", "F#3"], "8n", now);
         } else if (type === 'buff') {
-          sfxSynth.triggerAttackRelease(['G4', 'B4', 'D5', 'G5'], '16n', now);
-        } else if (type === 'shield') {
-          sfxSynth.triggerAttackRelease(['E4', 'G4', 'C5'], '16n', now);
-        } else if (type === 'tick') {
-          sfxSynth.triggerAttackRelease('C6', '32n', now);
-        } else if (type === 'finish') {
-          sfxSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '4n', now);
+          synth.triggerAttackRelease(["G4", "B4", "D5", "G5"], "16n", now);
+        } else if (type === 'end') {
+          synth.triggerAttackRelease(["C4", "E4", "G4", "C5"], "4n", now);
+        }
+      } catch (e) { }
+    }
+
+    function startBGM() {
+      if (typeof Tone === 'undefined' || bgmLoop) return;
+      try {
+        const bgmSynth = new Tone.Synth({
+          oscillator: { type: "sine" },
+          envelope: { attack: 0.1, decay: 0.2, sustain: 0.2, release: 0.8 }
+        }).toDestination();
+        bgmSynth.volume.value = -22;
+
+        const notes = ["C4", "E4", "G4", "B4", "A4", "G4", "E4", "D4"];
+        let step = 0;
+        bgmLoop = new Tone.Loop((time) => {
+          if (!isGameOver) {
+            bgmSynth.triggerAttackRelease(notes[step % notes.length], "8n", time);
+            step++;
+          }
+        }, "2n").start(0);
+        Tone.Transport.start();
+      } catch (e) { }
+    }
+
+    function stopBGM() {
+      try {
+        if (typeof Tone !== 'undefined') {
+          Tone.Transport.stop();
+        }
+      } catch (e) { }
+    }
+
+    // Cek apakah peserta sudah pernah mengerjakan di perangkat ini
+    window.addEventListener('DOMContentLoaded', () => {
+      elements.totalQuestions.innerText = questions.length;
+      checkPreviousAttempt();
+    });
+
+    function checkPreviousAttempt() {
+      try {
+        const savedData = localStorage.getItem(STORAGE_KEY);
+        if (savedData) {
+          const parsed = JSON.parse(savedData);
+          elements.lockedName.innerText = `Peserta: ${parsed.name}`;
+          elements.lockedScore.innerText = `${parsed.score} Poin`;
+          elements.lockedStats.innerText = `Jawaban Benar: ${parsed.correctCount} dari ${questions.length} Soal`;
+          switchScreen('locked');
         }
       } catch (e) {
-        // Abaikan error audio agar game tetap lancar
+        console.warn("LocalStorage tidak tersedia:", e);
       }
     }
 
-    function stopBgm() {
-      try {
-        if (bgmLoop) bgmLoop.stop();
-        if (typeof Tone !== 'undefined') Tone.Transport.stop();
-      } catch (e) { }
+    function switchScreen(screenName) {
+      Object.values(elements.screens).forEach(screen => screen.classList.remove('active'));
+      if (elements.screens[screenName]) {
+        elements.screens[screenName].classList.add('active');
+      }
     }
 
     function startGame() {
-      // Cek ulang apakah sudah terkunci
-      try {
-        const savedRecord = localStorage.getItem(STORAGE_KEY);
-        if (savedRecord) {
-          showLockedScreen(JSON.parse(savedRecord));
-          return;
-        }
-      } catch (e) { }
-
-      const inputName = elements.playerNameInput.value.trim();
-      if (!inputName) {
-        elements.nameError.innerText = "⚠️ Harap masukkan nama lengkapmu terlebih dahulu!";
+      const nameVal = elements.playerNameInput.value.trim();
+      if (!nameVal) {
+        elements.nameError.innerText = "⚠️ Harap masukkan nama lengkap atau NIM terlebih dahulu!";
         elements.playerNameInput.focus();
         return;
       }
-
       elements.nameError.innerText = "";
-      playerName = inputName;
+      playerName = nameVal;
+
       initAudio();
-
-      // Reset state
-      currentQuestionIndex = 0;
-      score = 0;
-      correctCount = 0;
-      streak = 0;
-      totalTimeLeft = 300; // 5 menit
-      buffs = { eliminate: 0, double: 0, shield: 0 };
-
-      elements.score.innerText = score;
-      updateStreakDisplay();
-      updateTimerDisplay();
-
-      // Tandai sedang mengerjakan di localStorage
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          name: playerName,
-          score: 0,
-          correctCount: 0,
-          completed: false
-        }));
-      } catch (e) { }
-
-      startCountdown();
+      playSFX('click');
+      runCountdown();
     }
 
-    function startCountdown() {
+    function runCountdown() {
       switchScreen('countdown');
       let count = 3;
       elements.countdownNumber.innerText = count;
-      playSfx('tick');
+      playSFX('click');
 
       const cdInterval = setInterval(() => {
         count--;
         if (count > 0) {
           elements.countdownNumber.innerText = count;
-          playSfx('tick');
+          playSFX('click');
         } else if (count === 0) {
-          elements.countdownNumber.innerText = "Mulai!";
-          playSfx('buff');
+          elements.countdownNumber.innerText = "MULAI!";
+          playSFX('buff');
         } else {
           clearInterval(cdInterval);
-          switchScreen('game');
-          startGlobalTimer();
-          loadQuestion();
+          beginQuizSession();
         }
       }, 850);
     }
 
+    function beginQuizSession() {
+      currentQuestionIndex = 0;
+      score = 0;
+      correctCount = 0;
+      streak = 0;
+      totalTimeLeft = 300;
+      isGameOver = false;
+      activeBuffs = {
+        eliminateNext: false,
+        doublePointsRemaining: 0,
+        shieldActive: false
+      };
+
+      updateHeaderUI();
+      startGlobalTimer();
+      switchScreen('game');
+      loadQuestion();
+    }
+
     function startGlobalTimer() {
-      clearInterval(globalTimerInterval);
+      updateTimerDisplay();
       globalTimerInterval = setInterval(() => {
+        if (isGameOver) {
+          clearInterval(globalTimerInterval);
+          return;
+        }
         totalTimeLeft--;
         updateTimerDisplay();
 
-        if (totalTimeLeft <= 30 && totalTimeLeft > 0) {
-          elements.timer.classList.add('warning');
-          if (totalTimeLeft <= 10) playSfx('tick');
-        }
-
         if (totalTimeLeft <= 0) {
           clearInterval(globalTimerInterval);
-          handleGlobalTimeOut();
+          endGame(true);
         }
       }, 1000);
     }
 
     function updateTimerDisplay() {
-      const safeTime = Math.max(0, totalTimeLeft);
-      const mins = Math.floor(safeTime / 60);
-      const secs = safeTime % 60;
-      elements.timer.innerText = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-    }
+      const mins = Math.floor(Math.max(0, totalTimeLeft) / 60);
+      const secs = Math.max(0, totalTimeLeft) % 60;
+      elements.timerDisplay.innerText = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 
-    function updateBuffDisplay(eliminateActive = false) {
-      elements.activeBuffs.innerHTML = '';
-      if (eliminateActive || buffs.eliminate > 0) {
-        elements.activeBuffs.innerHTML += `<div class="buff-badge-item">✂️ 1 Opsi Salah Dieliminasi</div>`;
-      }
-      if (buffs.double > 0) {
-        elements.activeBuffs.innerHTML += `<div class="buff-badge-item double">⭐ Skor 2x (${buffs.double} soal)</div>`;
-      }
-      if (buffs.shield > 0) {
-        elements.activeBuffs.innerHTML += `<div class="buff-badge-item shield">🛡️ Perisai Salah (${buffs.shield}x)</div>`;
-      }
-    }
-
-    function updateStreakDisplay() {
-      if (streak >= 2) {
-        elements.streak.innerText = `🔥 ${streak}x`;
+      if (totalTimeLeft <= 30) {
+        elements.timerDisplay.classList.add('warning');
       } else {
-        elements.streak.innerText = '';
+        elements.timerDisplay.classList.remove('warning');
+      }
+    }
+
+    function updateHeaderUI() {
+      elements.scoreDisplay.innerText = score;
+      elements.questionNumber.innerText = currentQuestionIndex + 1;
+      if (streak >= 2) {
+        elements.streakDisplay.innerText = `🔥 ${streak}x`;
+      } else {
+        elements.streakDisplay.innerText = "";
+      }
+      renderActiveBuffs();
+    }
+
+    function renderActiveBuffs() {
+      elements.activeBuffsContainer.innerHTML = '';
+      if (activeBuffs.eliminateNext) {
+        const badge = document.createElement('span');
+        badge.className = 'buff-badge-item';
+        badge.innerText = '✂️ 1 Opsi Salah Dieliminasi';
+        elements.activeBuffsContainer.appendChild(badge);
+      }
+      if (activeBuffs.doublePointsRemaining > 0) {
+        const badge = document.createElement('span');
+        badge.className = 'buff-badge-item double';
+        badge.innerText = `⭐ Skor 2x (${activeBuffs.doublePointsRemaining} soal)`;
+        elements.activeBuffsContainer.appendChild(badge);
+      }
+      if (activeBuffs.shieldActive) {
+        const badge = document.createElement('span');
+        badge.className = 'buff-badge-item shield';
+        badge.innerText = '🛡️ Perisai Aktif';
+        elements.activeBuffsContainer.appendChild(badge);
       }
     }
 
     function loadQuestion() {
-      isProcessing = false;
-      const eliminateActive = buffs.eliminate > 0;
-      if (eliminateActive) {
-        buffs.eliminate--;
-      }
-      updateBuffDisplay(eliminateActive);
+      isAnswered = false;
+      elements.feedbackMsg.innerText = "";
+      elements.feedbackMsg.className = "feedback";
+      updateHeaderUI();
 
-      const qData = questions[currentQuestionIndex];
-      elements.qNumber.innerText = currentQuestionIndex + 1;
-      elements.question.innerText = qData.text;
-      elements.feedback.innerText = "";
-      elements.feedback.className = "feedback";
-
-      // Render 4 opsi pilihan ganda
+      const currentQ = questions[currentQuestionIndex];
+      elements.questionText.innerText = currentQ.text;
       elements.optionsContainer.innerHTML = '';
-      const letters = ['A', 'B', 'C', 'D'];
 
-      qData.options.forEach((optionText, idx) => {
+      // Tentukan 1 indeks opsi salah jika buff eliminasi aktif
+      let eliminatedIndex = -1;
+      if (activeBuffs.eliminateNext) {
+        const wrongIndices = [0, 1, 2, 3].filter(idx => idx !== currentQ.correctIndex);
+        eliminatedIndex = wrongIndices[Math.floor(Math.random() * wrongIndices.length)];
+        activeBuffs.eliminateNext = false;
+        renderActiveBuffs();
+      }
+
+      const letters = ['A', 'B', 'C', 'D'];
+      currentQ.options.forEach((optText, index) => {
         const btn = document.createElement('button');
         btn.className = 'option-btn';
         btn.innerHTML = `
-                    <span class="option-letter">${letters[idx]}</span>
-                    <span>${optionText}</span>
+                    <span class="option-letter">${letters[index]}</span>
+                    <span>${optText}</span>
                 `;
-        btn.onclick = () => selectOption(idx, btn);
+
+        if (index === eliminatedIndex) {
+          btn.disabled = true;
+          btn.style.opacity = '0.35';
+          btn.style.textDecoration = 'line-through';
+        } else {
+          btn.onclick = () => handleOptionSelect(index, btn);
+        }
+
         elements.optionsContainer.appendChild(btn);
       });
-
-      // Jika buff eliminasi aktif, nonaktifkan 1 opsi salah secara acak
-      if (eliminateActive) {
-        const wrongIndices = [0, 1, 2, 3].filter(i => i !== qData.correctIndex);
-        const randomWrongIdx = wrongIndices[Math.floor(Math.random() * wrongIndices.length)];
-        const allBtns = elements.optionsContainer.querySelectorAll('.option-btn');
-        const eliminatedBtn = allBtns[randomWrongIdx];
-        eliminatedBtn.classList.add('wrong');
-        eliminatedBtn.disabled = true;
-        eliminatedBtn.style.opacity = '0.55';
-        elements.feedback.innerText = "✂️ Buff Eliminasi aktif! 1 opsi salah telah disingkirkan.";
-        elements.feedback.className = "feedback correct";
-      }
     }
 
-    function selectOption(selectedIndex, clickedBtn) {
-      if (isProcessing) return;
+    function handleOptionSelect(selectedIndex, btnElement) {
+      if (isAnswered || isGameOver) return;
 
-      const qData = questions[currentQuestionIndex];
-      const isCorrect = selectedIndex === qData.correctIndex;
-      const allBtns = elements.optionsContainer.querySelectorAll('.option-btn');
+      const currentQ = questions[currentQuestionIndex];
+      const isCorrect = selectedIndex === currentQ.correctIndex;
 
       if (isCorrect) {
-        isProcessing = true;
-        playSfx('correct');
-        clickedBtn.classList.add('correct');
-        allBtns.forEach(b => b.disabled = true);
+        isAnswered = true;
+        btnElement.classList.add('correct');
+        disableAllOptions();
 
-        correctCount++;
         streak++;
-        updateStreakDisplay();
-
-        // Hitung poin dasar + bonus streak + buff 2x
-        let basePoints = 50 + (streak > 1 ? (streak - 1) * 10 : 0);
-        let bonusNote = streak > 1 ? ` (Bonus Streak +${(streak - 1) * 10})` : '';
-
-        if (buffs.double > 0) {
-          basePoints *= 2;
-          buffs.double--;
-          bonusNote += " [2x Poin!]";
+        correctCount++;
+        let earned = 10 + Math.min((streak - 1) * 5, 25);
+        if (activeBuffs.doublePointsRemaining > 0) {
+          earned *= 2;
+          activeBuffs.doublePointsRemaining--;
         }
+        score += earned;
 
-        score += basePoints;
-        elements.score.innerText = score;
-        elements.feedback.innerText = `✅ Tepat Sekali! +${basePoints} Poin${bonusNote}`;
-        elements.feedback.className = "feedback correct";
+        playSFX('correct');
+        elements.feedbackMsg.className = "feedback correct";
+        elements.feedbackMsg.innerText = `✅ Tepat sekali! (+${earned} Poin)`;
+        updateHeaderUI();
 
-        updateBuffDisplay(false);
-        setTimeout(() => nextStep(), 1100);
+        setTimeout(proceedNextStep, 1100);
       } else {
-        // Cek apakah punya Perisai Kesalahan (Shield)
-        if (buffs.shield > 0) {
-          buffs.shield--;
-          playSfx('shield');
-          clickedBtn.classList.add('wrong');
-          clickedBtn.disabled = true;
-          clickedBtn.style.opacity = '0.6';
-          updateBuffDisplay(false);
-
-          elements.feedback.innerText = "🛡️ Perisai aktif! Opsi salah ditahan, silakan pilih jawaban lain!";
-          elements.feedback.className = "feedback correct";
-          return; // Beri kesempatan pilih ulang tanpa mengunci seluruh tombol
+        // Cek apakah perisai kesalahan aktif
+        if (activeBuffs.shieldActive) {
+          activeBuffs.shieldActive = false;
+          btnElement.disabled = true;
+          btnElement.classList.add('wrong');
+          playSFX('wrong');
+          renderActiveBuffs();
+          elements.feedbackMsg.className = "feedback wrong";
+          elements.feedbackMsg.innerText = "🛡️ Perisai melindungimu! Silakan pilih jawaban lain.";
+          return;
         }
 
-        // Jawaban salah tanpa perisai
-        isProcessing = true;
-        playSfx('wrong');
-        clickedBtn.classList.add('wrong');
-        allBtns[qData.correctIndex].classList.add('correct');
-        allBtns.forEach(b => b.disabled = true);
-
+        isAnswered = true;
         streak = 0;
-        updateStreakDisplay();
-        if (buffs.double > 0) buffs.double--;
-        updateBuffDisplay(false);
+        btnElement.classList.add('wrong');
 
-        const correctLetter = ['A', 'B', 'C', 'D'][qData.correctIndex];
-        elements.feedback.innerText = `❌ Kurang tepat! Jawaban benar adalah ${correctLetter}.`;
-        elements.feedback.className = "feedback wrong";
+        // Tandai jawaban yang benar
+        const allButtons = elements.optionsContainer.querySelectorAll('.option-btn');
+        if (allButtons[currentQ.correctIndex]) {
+          allButtons[currentQ.correctIndex].classList.add('correct');
+        }
+        disableAllOptions();
 
-        setTimeout(() => nextStep(), 1350);
+        playSFX('wrong');
+        elements.feedbackMsg.className = "feedback wrong";
+        elements.feedbackMsg.innerText = "❌ Kurang tepat! Perhatikan jawaban hijau yang benar.";
+        updateHeaderUI();
+
+        setTimeout(proceedNextStep, 1400);
       }
     }
 
-    function nextStep() {
+    function disableAllOptions() {
+      const allButtons = elements.optionsContainer.querySelectorAll('.option-btn');
+      allButtons.forEach(b => b.disabled = true);
+    }
+
+    function proceedNextStep() {
+      if (isGameOver) return;
       currentQuestionIndex++;
 
-      // Jika seluruh 20 soal selesai
       if (currentQuestionIndex >= questions.length) {
-        clearInterval(globalTimerInterval);
-        finishQuiz(false);
+        endGame(false);
         return;
       }
 
-      // Setiap kelipatan 5 soal (setelah soal 5, 10, 15), tawarkan Buff Checkpoint
+      // Tampilkan layar pemilihan Buff setiap kelipatan 5 soal (soal ke-5, 10, 15)
       if (currentQuestionIndex % 5 === 0) {
+        playSFX('buff');
         switchScreen('buff');
-        return;
+      } else {
+        loadQuestion();
       }
-
-      loadQuestion();
     }
 
-    function selectBuff(type) {
-      playSfx('buff');
-      if (type === 'eliminate') {
-        buffs.eliminate += 1;
-      } else if (type === 'double') {
-        buffs.double += 3;
-      } else if (type === 'shield') {
-        buffs.shield += 1;
+    function selectBuff(buffType) {
+      playSFX('buff');
+      if (buffType === 'eliminate') {
+        activeBuffs.eliminateNext = true;
+      } else if (buffType === 'double') {
+        activeBuffs.doublePointsRemaining = 3;
+      } else if (buffType === 'shield') {
+        activeBuffs.shieldActive = true;
       }
       switchScreen('game');
       loadQuestion();
     }
 
-    function handleGlobalTimeOut() {
-      isProcessing = true;
-      finishQuiz(true);
-    }
+    function endGame(isTimeOut) {
+      if (isGameOver) return;
+      isGameOver = true;
+      clearInterval(globalTimerInterval);
+      stopBGM();
+      playSFX('end');
 
-    function finishQuiz(isTimeOut) {
-      stopBgm();
-      switchScreen('calculating');
-
-      // Simpan hasil final ke localStorage agar terkunci 1x pengerjaan
+      // Simpan hasil ke localStorage untuk mengunci 1x pengerjaan
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           name: playerName,
           score: score,
           correctCount: correctCount,
-          completed: true
+          completedAt: new Date().toISOString()
         }));
       } catch (e) { }
 
+      switchScreen('calculating');
+
       setTimeout(() => {
-        playSfx('finish');
         if (isTimeOut) {
           elements.endTitle.innerText = "⏰ Waktu 5 Menit Habis!";
           elements.endSubtitle.innerText = "Sesi otomatis dihentikan dan seluruh nilai yang terkumpul telah diakumulasikan.";
         } else {
           elements.endTitle.innerText = "🎉 Hasil Akhir Kuis";
-          elements.endSubtitle.innerText = "Terima kasih telah menyimak materi AoGi: Enhance Your CV with Gemini AI hari ini!";
+          elements.endSubtitle.innerText = "Terima kasih telah menyimak materi AoGi #6: Gemini Notebook hari ini!";
         }
 
         elements.finalName.innerText = `Peserta: ${playerName}`;
@@ -1372,11 +1369,11 @@
         elements.finalStats.innerText = `Jawaban Benar: ${correctCount} dari ${questions.length} Soal`;
 
         if (correctCount >= 17) {
-          elements.evaluationMsg.innerText = "🌟 Luar biasa! Kamu siap menyulap CV, Portofolio Web, dan LinkedIn dengan Gemini AI!";
+          elements.evaluationMsg.innerText = "🌟 Luar biasa! Kamu menguasai seluruh fitur Studio dan cara belajar efektif di Gemini Notebook!";
         } else if (correctCount >= 12) {
-          elements.evaluationMsg.innerText = "👏 Hebat! Pemahamanmu tentang optimasi CV dan fitur Gemini sudah sangat baik.";
+          elements.evaluationMsg.innerText = "👏 Hebat! Pemahamanmu tentang fitur Gemini Notebook dan framework prompting sudah sangat baik.";
         } else {
-          elements.evaluationMsg.innerText = "💡 Bagus! Yuk praktikkan langsung template prompt CV & LinkedIn dari materi hari ini.";
+          elements.evaluationMsg.innerText = "💡 Bagus! Yuk langsung coba unggah file materi kuliahmu ke Gemini Notebook Studio!";
         }
 
         switchScreen('end');
